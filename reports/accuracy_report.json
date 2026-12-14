@@ -1,0 +1,113 @@
+{
+  "train_samples": 32000,
+  "test_samples": 8000,
+  "feature_count": 32,
+  "best_model": "Hybrid (Lexical + Char N-gram)",
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "cv_accuracy_mean": 0.7818,
+      "cv_accuracy_std": 0.0049,
+      "test_accuracy": 0.7812,
+      "precision": 0.8391,
+      "recall": 0.696,
+      "f1_score": 0.7609,
+      "roc_auc": 0.865,
+      "confusion_matrix": [
+        [
+          3466,
+          534
+        ],
+        [
+          1216,
+          2784
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Safe (0)     0.7403    0.8665    0.7984      4000\nPhishing (1)     0.8391    0.6960    0.7609      4000\n\n    accuracy                         0.7812      8000\n   macro avg     0.7897    0.7812    0.7796      8000\nweighted avg     0.7897    0.7812    0.7796      8000\n"
+    },
+    {
+      "model": "Decision Tree",
+      "cv_accuracy_mean": 0.8289,
+      "cv_accuracy_std": 0.0022,
+      "test_accuracy": 0.833,
+      "precision": 0.862,
+      "recall": 0.793,
+      "f1_score": 0.826,
+      "roc_auc": 0.8775,
+      "confusion_matrix": [
+        [
+          3492,
+          508
+        ],
+        [
+          828,
+          3172
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Safe (0)     0.8083    0.8730    0.8394      4000\nPhishing (1)     0.8620    0.7930    0.8260      4000\n\n    accuracy                         0.8330      8000\n   macro avg     0.8351    0.8330    0.8327      8000\nweighted avg     0.8351    0.8330    0.8327      8000\n"
+    },
+    {
+      "model": "Random Forest",
+      "cv_accuracy_mean": 0.8694,
+      "cv_accuracy_std": 0.0039,
+      "test_accuracy": 0.869,
+      "precision": 0.8884,
+      "recall": 0.844,
+      "f1_score": 0.8656,
+      "roc_auc": 0.932,
+      "confusion_matrix": [
+        [
+          3576,
+          424
+        ],
+        [
+          624,
+          3376
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Safe (0)     0.8514    0.8940    0.8722      4000\nPhishing (1)     0.8884    0.8440    0.8656      4000\n\n    accuracy                         0.8690      8000\n   macro avg     0.8699    0.8690    0.8689      8000\nweighted avg     0.8699    0.8690    0.8689      8000\n"
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_accuracy_mean": 0.8612,
+      "cv_accuracy_std": 0.0043,
+      "test_accuracy": 0.8621,
+      "precision": 0.9038,
+      "recall": 0.8105,
+      "f1_score": 0.8546,
+      "roc_auc": 0.9328,
+      "confusion_matrix": [
+        [
+          3655,
+          345
+        ],
+        [
+          758,
+          3242
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Safe (0)     0.8282    0.9137    0.8689      4000\nPhishing (1)     0.9038    0.8105    0.8546      4000\n\n    accuracy                         0.8621      8000\n   macro avg     0.8660    0.8621    0.8618      8000\nweighted avg     0.8660    0.8621    0.8618      8000\n"
+    },
+    {
+      "model": "Hybrid (Lexical + Char N-gram)",
+      "cv_accuracy_mean": 0.92,
+      "cv_accuracy_std": 0.0019,
+      "test_accuracy": 0.9185,
+      "precision": 0.9419,
+      "recall": 0.892,
+      "f1_score": 0.9163,
+      "roc_auc": 0.9746,
+      "confusion_matrix": [
+        [
+          3780,
+          220
+        ],
+        [
+          432,
+          3568
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Safe (0)     0.8974    0.9450    0.9206      4000\nPhishing (1)     0.9419    0.8920    0.9163      4000\n\n    accuracy                         0.9185      8000\n   macro avg     0.9197    0.9185    0.9184      8000\nweighted avg     0.9197    0.9185    0.9184      8000\n"
+    }
+  ]
+}

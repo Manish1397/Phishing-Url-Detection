@@ -1,0 +1,155 @@
+{
+  "total_urls": 40000,
+  "safe_count": 20000,
+  "phishing_count": 20000,
+  "comparison": [
+    {
+      "feature": "url_length",
+      "safe_mean": 39.0707,
+      "phishing_mean": 63.0108,
+      "safe_median": 32.0,
+      "phishing_median": 40.5
+    },
+    {
+      "feature": "hostname_length",
+      "safe_mean": 16.6528,
+      "phishing_mean": 22.3133,
+      "safe_median": 16.0,
+      "phishing_median": 18.0
+    },
+    {
+      "feature": "path_length",
+      "safe_mean": 20.1094,
+      "phishing_mean": 23.7001,
+      "safe_median": 15.0,
+      "phishing_median": 15.0
+    },
+    {
+      "feature": "query_length",
+      "safe_mean": 2.2064,
+      "phishing_mean": 16.6039,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "dot_count",
+      "safe_mean": 1.8715,
+      "phishing_mean": 2.8663,
+      "safe_median": 2.0,
+      "phishing_median": 2.0
+    },
+    {
+      "feature": "hyphen_count",
+      "safe_mean": 1.0393,
+      "phishing_mean": 0.7336,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "underscore_count",
+      "safe_mean": 0.3246,
+      "phishing_mean": 0.2559,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "slash_count",
+      "safe_mean": 1.7368,
+      "phishing_mean": 2.5723,
+      "safe_median": 2.0,
+      "phishing_median": 2.0
+    },
+    {
+      "feature": "at_symbol_count",
+      "safe_mean": 0.0004,
+      "phishing_mean": 0.0157,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "special_char_count",
+      "safe_mean": 5.4044,
+      "phishing_mean": 8.0082,
+      "safe_median": 4.0,
+      "phishing_median": 5.0
+    },
+    {
+      "feature": "digit_count",
+      "safe_mean": 2.3584,
+      "phishing_mean": 8.9054,
+      "safe_median": 0.0,
+      "phishing_median": 1.0
+    },
+    {
+      "feature": "has_ip_address",
+      "safe_mean": 0.0001,
+      "phishing_mean": 0.0219,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "subdomain_count",
+      "safe_mean": 0.5362,
+      "phishing_mean": 0.8558,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "prefix_suffix_hyphen",
+      "safe_mean": 0.0525,
+      "phishing_mean": 0.0978,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "suspicious_tld",
+      "safe_mean": 0.0042,
+      "phishing_mean": 0.0588,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "url_entropy",
+      "safe_mean": 3.9422,
+      "phishing_mean": 4.1616,
+      "safe_median": 3.9939,
+      "phishing_median": 4.1348
+    },
+    {
+      "feature": "hostname_entropy",
+      "safe_mean": 3.3235,
+      "phishing_mean": 3.4565,
+      "safe_median": 3.3661,
+      "phishing_median": 3.4613
+    },
+    {
+      "feature": "suspicious_keyword_count",
+      "safe_mean": 0.004,
+      "phishing_mean": 0.4096,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "brand_impersonation",
+      "safe_mean": 0.0016,
+      "phishing_mean": 0.1031,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    },
+    {
+      "feature": "brand_typosquatting",
+      "safe_mean": 0.0001,
+      "phishing_mean": 0.0003,
+      "safe_median": 0.0,
+      "phishing_median": 0.0
+    }
+  ],
+  "domain_age_summary": {
+    "safe_sampled": 22,
+    "phishing_sampled": 11,
+    "safe_mean_days": 9152.6,
+    "phishing_mean_days": 5928.6,
+    "safe_median_days": 9673.0,
+    "phishing_median_days": 7553.0
+  }
+}

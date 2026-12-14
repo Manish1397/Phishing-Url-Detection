@@ -1,0 +1,31 @@
+==============================================================================
+PHISHING vs SAFE URL FEATURE ANALYSIS REPORT
+Dataset size: 40000 URLs (20000 Safe, 20000 Phishing)
+==============================================================================
+Feature                         Safe Mean   Phish Mean   Safe Med  Phish Med
+------------------------------------------------------------------------------
+url_length                        39.0707      63.0108      32.00      40.50
+hostname_length                   16.6528      22.3133      16.00      18.00
+path_length                       20.1094      23.7001      15.00      15.00
+query_length                       2.2064      16.6039       0.00       0.00
+dot_count                          1.8715       2.8663       2.00       2.00
+hyphen_count                       1.0393       0.7336       0.00       0.00
+underscore_count                   0.3246       0.2559       0.00       0.00
+slash_count                        1.7368       2.5723       2.00       2.00
+at_symbol_count                    0.0004       0.0157       0.00       0.00
+special_char_count                 5.4044       8.0082       4.00       5.00
+digit_count                        2.3584       8.9054       0.00       1.00
+has_ip_address                     0.0001       0.0219       0.00       0.00
+subdomain_count                    0.5362       0.8558       0.00       0.00
+prefix_suffix_hyphen               0.0525       0.0978       0.00       0.00
+suspicious_tld                     0.0042       0.0588       0.00       0.00
+url_entropy                        3.9422       4.1616       3.99       4.13
+hostname_entropy                   3.3235       3.4565       3.37       3.46
+suspicious_keyword_count           0.0040       0.4096       0.00       0.00
+brand_impersonation                0.0016       0.1031       0.00       0.00
+brand_typosquatting                0.0001       0.0003       0.00       0.00
+------------------------------------------------------------------------------
+WHOIS DOMAIN AGE SAMPLE COMPARISON (days)
+  Safe domains (n=22): mean=9152.6 days, median=9673.0 days
+  Phishing domains (n=11): mean=5928.6 days, median=7553.0 days
+==============================================================================
