@@ -1,4 +1,4 @@
-# Phishing URL Detection 
+# Phishing URL Detection (Final Semester Micro Project)
 
 A complete **Phishing URL Detection** system combining **DSA I (Strings)**, **Cybersecurity**, and **Machine Learning** using a balanced 40,000-URL dataset combined from the **Kaggle Phishing Site URLs** and **UCI PhiUSIIL Phishing URL** datasets.
 
